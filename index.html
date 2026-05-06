@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Clone</title>
+  <meta name="description" content="Responsive YouTube-style video listing page built with Tailwind CSS." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/line-clamp"></script>
+  <script>
+    tailwind.config = {
+      plugins: [tailwindcssLineClamp],
+    };
+  </script>
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-900">
+  <header class="bg-white border-b border-slate-200 shadow-sm">
+    <div class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+      <div>
+        <h1 class="text-xl font-semibold">YouTube Clone</h1>
+        <p class="text-sm text-slate-500">Browse videos from a public API with responsive cards and skeleton loading.</p>
+      </div>
+      <div class="inline-flex items-center gap-2 rounded-full bg-slate-100 px-4 py-2 text-sm text-slate-600 shadow-inner">
+        <span class="h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+        API-powered video feed
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+    <section id="status-message" class="mb-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900 shadow-sm hidden"></section>
+    <div id="video-container" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
